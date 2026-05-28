@@ -1,6 +1,7 @@
 import React from 'react';
 import { SiPython, SiFirebase, SiOpenai, SiJavascript } from 'react-icons/si';
 import { FaChartBar } from 'react-icons/fa';
+import toast from 'react-hot-toast';
 
 function About() {
   const softwareSkills = [

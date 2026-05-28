@@ -12,6 +12,7 @@ import { auth } from './firebase';
 
 import { SiFirebase, SiOpenai, SiPython } from 'react-icons/si';
 import { FaLinkedinIn, FaGithub, FaEnvelope, FaChartBar } from 'react-icons/fa';
+import toast from 'react-hot-toast';
 
 function App() {
   const [isAdmin, setIsAdmin] = useState(false); 
